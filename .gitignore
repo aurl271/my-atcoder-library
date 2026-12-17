@@ -1,0 +1,18 @@
+# 解答、実行ファイル、個人のエディタ設定を公開対象から外す
+*
+!/.gitignore
+!/README.md
+!/.vscode/
+!/.vscode/atcoder.code-snippets
+!/atcoder/
+!/atcoder/a.cpp
+!/atcoder/lib/
+!/atcoder/tests/
+!/atcoder/tools/
+
+!/atcoder/lib/**/
+!/atcoder/lib/**/*.cpp
+!/atcoder/tests/**/
+!/atcoder/tests/**/*.cpp
+!/atcoder/tools/**/
+!/atcoder/tools/**/*.py
