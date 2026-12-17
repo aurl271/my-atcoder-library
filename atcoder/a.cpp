@@ -1,4 +1,4 @@
-// https://github.com/aurl271/atcoder-library
+// https://github.com/aurl271/my-atcoder-library
 #include <bits/stdc++.h>
 using namespace std;
 #if __has_include(<atcoder/all>)

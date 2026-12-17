@@ -1,4 +1,4 @@
-# AtCoder Library
+# My AtCoder Library
 
 AtCoder 用の C++17 テンプレートと個人ライブラリです。VS Code のスニペットで必要な実装を解答ファイルに挿入し、1 ファイルで提出できます。
 
